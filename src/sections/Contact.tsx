@@ -1,6 +1,6 @@
-import { motion } from 'motion/react';
-import SectionHeading from '@/components/SectionHeading';
-import { Mail, Phone, MapPin, Send } from 'lucide-react';
+import { motion } from "motion/react";
+import SectionHeading from "@/components/SectionHeading";
+import { Mail, Phone, MapPin, Send } from "lucide-react";
 
 export default function Contact() {
   return (
@@ -20,7 +20,8 @@ export default function Contact() {
           >
             <h3 className="text-3xl font-bold mb-8">Get in Touch</h3>
             <p className="text-white/60 mb-12 text-lg leading-relaxed">
-              Ready to start your next project? Our team is here to help you navigate the digital landscape.
+              Ready to start your next project? Our team is here to help you
+              navigate the digital landscape.
             </p>
 
             <div className="space-y-8">
@@ -29,7 +30,9 @@ export default function Contact() {
                   <Mail className="w-6 h-6 text-primary group-hover:text-white" />
                 </div>
                 <div>
-                  <p className="text-sm text-white/40 font-bold uppercase tracking-widest mb-1">Email Us</p>
+                  <p className="text-sm text-white/40 font-bold uppercase tracking-widest mb-1">
+                    Email Us
+                  </p>
                   <p className="text-xl font-semibold">hello@bloatware.it</p>
                 </div>
               </div>
@@ -39,8 +42,10 @@ export default function Contact() {
                   <Phone className="w-6 h-6 text-primary group-hover:text-white" />
                 </div>
                 <div>
-                  <p className="text-sm text-white/40 font-bold uppercase tracking-widest mb-1">Call Us</p>
-                  <p className="text-xl font-semibold">+1 (555) 123-4567</p>
+                  <p className="text-sm text-white/40 font-bold uppercase tracking-widest mb-1">
+                    Call Us
+                  </p>
+                  <p className="text-xl font-semibold">+91 9627492522</p>
                 </div>
               </div>
 
@@ -49,8 +54,12 @@ export default function Contact() {
                   <MapPin className="w-6 h-6 text-primary group-hover:text-white" />
                 </div>
                 <div>
-                  <p className="text-sm text-white/40 font-bold uppercase tracking-widest mb-1">Visit Us</p>
-                  <p className="text-xl font-semibold">123 Tech Avenue, Silicon Valley, CA</p>
+                  <p className="text-sm text-white/40 font-bold uppercase tracking-widest mb-1">
+                    Visit Us
+                  </p>
+                  <p className="text-xl font-semibold">
+                    noida, Uttar Pradesh, India
+                  </p>
                 </div>
               </div>
             </div>
@@ -61,7 +70,10 @@ export default function Contact() {
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3168.639290622367!2d-122.08374688469248!3d37.42199987982519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fbbaad3396535%3A0x864016d410b655d!2sGoogleplex!5e0!3m2!1sen!2sus!4v1634567890123!5m2!1sen!2sus"
                 width="100%"
                 height="100%"
-                style={{ border: 0, filter: 'invert(90%) hue-rotate(180deg) brightness(0.8)' }}
+                style={{
+                  border: 0,
+                  filter: "invert(90%) hue-rotate(180deg) brightness(0.8)",
+                }}
                 allowFullScreen
                 loading="lazy"
               />
@@ -78,7 +90,9 @@ export default function Contact() {
             <form className="space-y-6">
               <div className="grid sm:grid-cols-2 gap-6">
                 <div className="space-y-2">
-                  <label className="text-sm font-bold text-white/60 ml-2">Full Name</label>
+                  <label className="text-sm font-bold text-white/60 ml-2">
+                    Full Name
+                  </label>
                   <input
                     type="text"
                     placeholder="John Doe"
@@ -86,17 +100,21 @@ export default function Contact() {
                   />
                 </div>
                 <div className="space-y-2">
-                  <label className="text-sm font-bold text-white/60 ml-2">Email Address</label>
+                  <label className="text-sm font-bold text-white/60 ml-2">
+                    Email Address
+                  </label>
                   <input
                     type="email"
-                    placeholder="john@example.com"
+                    placeholder="bloatware@gmail.com"
                     className="w-full px-6 py-4 rounded-2xl bg-white/5 border border-white/10 focus:border-primary focus:outline-none transition-colors"
                   />
                 </div>
               </div>
 
               <div className="space-y-2">
-                <label className="text-sm font-bold text-white/60 ml-2">Subject</label>
+                <label className="text-sm font-bold text-white/60 ml-2">
+                  Subject
+                </label>
                 <select className="w-full px-6 py-4 rounded-2xl bg-white/5 border border-white/10 focus:border-primary focus:outline-none transition-colors appearance-none">
                   <option className="bg-darker">Web Development</option>
                   <option className="bg-darker">Mobile App</option>
@@ -106,7 +124,9 @@ export default function Contact() {
               </div>
 
               <div className="space-y-2">
-                <label className="text-sm font-bold text-white/60 ml-2">Message</label>
+                <label className="text-sm font-bold text-white/60 ml-2">
+                  Message
+                </label>
                 <textarea
                   placeholder="Tell us about your project..."
                   rows={6}
